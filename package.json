@@ -1,0 +1,6 @@
+{
+  "name": "note-taker",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" }
+}
